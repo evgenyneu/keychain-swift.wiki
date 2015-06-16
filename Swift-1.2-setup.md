@@ -3,7 +3,7 @@ KeychainsSwift is using Swift 2.0. Here is how to setup the previous version tha
 
 **Add source (iOS 7+)**
 
-Simply add [KeychainSwiftDistrib.swift](https://github.com/exchangegroup/keychain-swift/blob/master/Distrib/KeychainSwiftDistrib.swift) file into your Xcode project.
+Simply add [KeychainSwiftDistrib.swift](https://github.com/exchangegroup/keychain-swift/blob/0.1.8/Distrib/KeychainSwiftDistrib.swift) file into your Xcode project.
 
 **Setup with Carthage (iOS 8+)**
 
