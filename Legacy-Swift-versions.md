@@ -6,7 +6,7 @@ Use the following setup instructions for the previous versions of the library if
 
 * *File*: [KeychainSwiftDistrib.swift](https://github.com/marketplacer/keychain-swift/blob/swift_2_3/Distrib/KeychainSwiftDistrib.swift)
 * *Carthage*: `github "exchangegroup/keychain-swift" "swift_2_3"`
-* *CocoaPods*: `pod 'KeychainSwift', git: "https://github.com/marketplacer/keychain-swift.git", tag: "swift_2_3"`
+* *CocoaPods*: `pod 'KeychainSwift', git: "https://github.com/marketplacer/keychain-swift.git", branch: "swift_2_3"`
 
 
 ## Swift 2.2
