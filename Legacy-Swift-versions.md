@@ -7,7 +7,7 @@ Use the following setup instructions for the previous versions of the library if
 
 * *File*: [KeychainSwiftDistrib.swift](https://github.com/exchangegroup/keychain-swift/blob/3.0.16/Distrib/KeychainSwiftDistrib.swift)
 * *Carthage*: `github "exchangegroup/keychain-swift" ~> 3.0`
-* *CocoaPods*: pod 'KeychainSwift', '~> 3.0'
+* *CocoaPods*: `pod 'KeychainSwift', '~> 3.0'`
 
 
 ## Swift 1.2
