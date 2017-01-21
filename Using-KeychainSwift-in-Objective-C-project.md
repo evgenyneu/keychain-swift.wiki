@@ -14,6 +14,6 @@ This is how to use KeychainSwift in Objective-C apps.
 }
 ```
 
-*Note*: You might need to remove `import KeychainSwift` from `KeychainSwiftCBridge.swift` in your project.
+*Note*: You might need to remove `import KeychainSwift` from `KeychainSwiftCBridge.swift` file in your project.
 
 
