@@ -1,6 +1,6 @@
 Use the following setup instructions for the previous versions of the library if you use an older version of Swift.
 
-## Swift 3.0 Xcode 8.2
+## Swift 3.0
 
 *Library version / git tag:* 7.0.1
 
