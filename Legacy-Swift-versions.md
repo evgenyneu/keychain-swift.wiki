@@ -53,3 +53,8 @@ Use the following setup instructions for the previous versions of the library if
 * *File*: [KeychainSwiftDistrib.swift](https://github.com/exchangegroup/keychain-swift/blob/0.1.8/Distrib/KeychainSwiftDistrib.swift)
 * *Carthage*: `github "exchangegroup/keychain-swift" ~> 0.1`
 * *CocoaPods*: `pod 'KeychainSwift', '~> 0.1'`
+
+
+**iOS 7 support**
+
+Use [iOS 7 compatible](https://github.com/evgenyneu/keychain-swift/blob/iOS7/Distrib/KeychainSwiftDistrib.swift) version of the library.
