@@ -1,5 +1,15 @@
 Use the following setup instructions for the previous versions of the library if you use an older version of Swift.
 
+## Swift 4.0 Xcode 9
+
+*Library version / git tag:* 11.0.0
+
+* *File*: [KeychainSwiftDistrib.swift](https://github.com/evgenyneu/keychain-swift/blob/11.0.0/Distrib/KeychainSwiftDistrib.swift)
+* *Carthage*: `github "evgenyneu/keychain-swift" ~> 11.0`
+* *CocoaPods*: `pod 'KeychainSwift', '~> 11.0'`
+* *Swift Package Manager*: specify the `11.0.0` version.
+
+
 ## Swift 3.1 Xcode 8.3
 
 *Library version / git tag:* 8.0.3
